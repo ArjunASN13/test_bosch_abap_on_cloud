@@ -1,0 +1,5 @@
+CLASS zbp_bsh_asn_booking DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zbsh_asn_travel.
+ENDCLASS.
+
+CLASS zbp_bsh_asn_booking IMPLEMENTATION.
+ENDCLASS.
